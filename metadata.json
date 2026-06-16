@@ -1,0 +1,6 @@
+{
+  "name": "AS BIT",
+  "description": "Página web premium para AS BIT, empresa paraguaya de transformación digital que ayuda a negocios a conseguir clientes con desarrollo web estratégico y SEO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
